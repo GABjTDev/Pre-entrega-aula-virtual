@@ -1,0 +1,13 @@
+{
+  "name": "Pre-Entrega-de-Proyecto",
+  "version": "1.0.0",
+  "description": "Proyecto para la materia de NodeJS aulasvirtuales.bue.edu.ar",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "Gabriel Rea",
+  "license": "ISC",
+  "type": "module"
+}
